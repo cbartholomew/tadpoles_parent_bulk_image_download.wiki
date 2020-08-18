@@ -1,5 +1,7 @@
 Tadpoles Bulk Image Download Script
+
 Author: Christopher Bartholomew (cbartholomew@gmail.com)
+
 Description: This script allows the parent to download multiple images and videos based on the chosen month from the Tadpoles website. I have three children with over 5 years’ worth of images and videos for each one, and so downloading 1-by-1 was not an option. 
 
 Note: the word document included w/ this script contains images. 
