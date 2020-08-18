@@ -10,17 +10,6 @@ Note: the word document included w/ this script contains images.
  
 2.	In the “Search” field at the top, type “Downloads”. Then, select “Location”. Here you’ll want to create a new folder (right click in the folders area, then go to “New”-> “Folder”). Your images will be stored to this folder after selecting it. Note: you do not have to create a new folder, but I recommend selecting a folder that’s empty because a bunch of stuff downloads. If you have another folder for photos, you can select that here instead. 
  
-Selecting the location in chrome.
-
- 
-When the dialog comes up, right click, and create new folder. Name it “tadpoles” for simplicity. For Mac users, you’ll need to click the new folder icon or save it in another location. 
-
-
- 
-Selecting the newly created folder. 
- 
-Finish by selecting the folder and pressing the “Select Folder” button. 
-
 3.	Once a location has been set, login to https://www.tadpoles.com/. At the top, select your child (or “all kids”), then, select “observations” from the timeline, then finally, the month you wish to pull down. Remember, this script only works by running it month by month. 
 
 4.	You’ll need to enter the “Chrome Console” to run the script. You can accomplish this by either the following ways:
