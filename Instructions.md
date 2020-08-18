@@ -25,6 +25,9 @@ Note: the word document included w/ this script contains images.
 
 8.	Then, paste the contents in the chrome console. It should look something like this when you’re completed the paste. 
  
-9.	Finally, in the console, press “Enter” on your keyboard. This will initiate the download of the images and videos to your folder. You should start seeing them download – Note 1: google chrome may interject about multiple downloads through a prompt in the right-hand-corner, if it does, you should “allow” multiple downloads for this page – otherwise, the script will stop downloading.  
+9.	Finally, in the console, press “Enter” on your keyboard. This will initiate the download of the images and videos to your folder. You should start seeing them download – 
+
+Note 1: google chrome may interject about multiple downloads through a prompt in the right-hand-corner, if it does, you should “allow” multiple downloads for this page – otherwise, the script will stop downloading.  
+
 Note 2: if you intend to download multiple months, all you need to do is click on the new month in the Tadpoles page, then, in the console window, press the “up arrow” on your keyboard, this will bring up the script that you’ve just ran, and then, you’d hit enter on the keyboard to re-execute it. 
 
